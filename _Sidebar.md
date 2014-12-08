@@ -1,9 +1,9 @@
 ### Users
-* [Configuration Examples](http://github.com) `[[Configuration Examples|config]]`
-* [Download / Forums](http://www.spigotmc.org/resources/titlemanager.1049/) `[[Configuration Examples|config]]`
+* [[Configuration Examples|config]]
+* [[Download / Forums|config]]
 
 ### Developers
 * [[Title Object|api-title]]
 * [[Tab Object|api-tab]]
 * [[Actionbar Object|api-actionbar]]
-* [[Animations|animations]]
+* [[Animations|api-animations]]
