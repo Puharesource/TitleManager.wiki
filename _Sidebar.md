@@ -4,6 +4,6 @@
 
 ### Developers
 * [[Title Object|api-title]]
-* [Tab Object](http://github.com) `[[Configuration Examples|api-tab]]`
-* [Actionbar Object](http://github.com) `[[Configuration Examples|api-actionbar]]`
-* [Animations](http://github.com) `[[Configuration Examples|animations]]`
+* [[Tab Object|api-tab]]
+* [[Actionbar Object|api-actionbar]]
+* [[Animations|animations]]
