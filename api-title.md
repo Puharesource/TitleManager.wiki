@@ -1,7 +1,7 @@
 # Title Object
 `TitleObject.java` controls everything to do with the floating messages on your screen.
 
-###### Simple example title functions
+##### Simple example title functions
 This will simply show a given title and subtitle on the players screen.
 ````java
 void sendFloatingText(Player player, String title, String subtitle) {
@@ -14,7 +14,7 @@ void sendFloatingText(Player player, String title, int fadeIn, int stay, int fad
   new TitleObject(title, TitleObject.Position.TITLE).setFadeIn(fadeIn).setStay(stay).setFadeOut(fadeOut).send(player);
 }
 ````
-###### Simple example event
+##### Simple example event
 ````java
 @EventHandler
 public void onTitleSend(TitleEvent event) {
