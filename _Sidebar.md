@@ -1,5 +1,6 @@
 ### Users
 * [[Configuration Examples|config]]
+* [[Commands|commands]]
 * [[Permission Nodes|permissions]]
 * [Download / Forums](http://www.spigotmc.org/resources/titlemanager.1049/)
 
