@@ -1,6 +1,6 @@
 ### Users
 * [[Configuration Examples|config]]
-* [[Download / Forums|config]]
+* [Download / Forums|config](http://www.spigotmc.org/resources/titlemanager.1049/)
 
 ### Developers
 * [[Title Object|api-title]]
