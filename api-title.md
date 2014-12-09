@@ -11,7 +11,7 @@ void sendFloatingText(Player player, String title, String subtitle) {
 This will show a given title (without a subtitle) on the players screen, with a given fade in, stay and fade out time.
 ````java
 void sendFloatingText(Player player, String title, int fadeIn, int stay, int fadeOut) {
-  new TitleObject(title, TitleObject.Position.TITLE).setFadeIn(fadeIn).setStay(stay).setFadeOut(fadeOut).send(player);
+  new TitleObject(title, TitleObject.TitleType.TITLE).setFadeIn(fadeIn).setStay(stay).setFadeOut(fadeOut).send(player);
 }
 ````
 ##### Simple example event
