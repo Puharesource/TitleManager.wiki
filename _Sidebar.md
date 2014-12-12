@@ -2,6 +2,7 @@
 * [[Configuration Examples|config]]
 * [[Commands|commands]]
 * [[Permission Nodes|permissions]]
+* [[Variables|variables]]
 * [Download / Forums](http://www.spigotmc.org/resources/titlemanager.1049/)
 
 ### Developers
