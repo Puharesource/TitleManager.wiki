@@ -4,3 +4,4 @@
 * /tm **msg <player> <message>** - Sends a title message to the specified player, put <nl> inside of the message, to add a subtitle.
 * /tm **abc <message>** - Sends an actionbar title message to everyone on the server.
 * /tm **amsg <player> <message>** - Sends an actionbar title message to the specified player.
+* /tm **animations** - Lists the amount of animations currently loaded.
