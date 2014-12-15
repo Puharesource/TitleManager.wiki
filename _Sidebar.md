@@ -1,6 +1,6 @@
 ### Users
 * [[Configuration Examples|config]]
-* [[Animation configuration examples|animation-config]]
+* [[Animation Examples|animation-config]]
 * [[Commands|commands]]
 * [[Permission Nodes|permissions]]
 * [[Variables|variables]]
