@@ -35,3 +35,5 @@ welcome_message:
  * **fadeOut** - Sets the amount of time for which the message stays on the player's screen, calculated in ticks (20 times a second)
  * **first-join** - This title will only be shown to new players.
   * **title/subtitle** - Allows you to change the message shown to the player on their first join.
+
+**NOTE**: Adding animation:NAME-OF-ANIMATION will display the given animation instead.
