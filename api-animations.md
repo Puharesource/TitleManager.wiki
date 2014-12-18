@@ -4,7 +4,7 @@ Animations are broken up in several ways. These ways are: Individual frames, seq
 ## AnimationFrame
 An AnimationFrame is one frame in the sequence. Each animation time has text, fade in time, stay time and fade out time. In tab animations and actionbar animations, the times all do the same thing. In title (hovering text), the fade in and out times dictate how long the title fades in and out. 
 
-To create an animation frame, the code looks a little like this:
+To create an animation frame, the code looks a little like this:     
 `public AnimationFrame createAnimationFrame(String text, int fadeIn, int stay, int fadeOut) {
      return new AnimationFrame(text, fadeIn, stay, fadeOut);
 }`
