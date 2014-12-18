@@ -49,3 +49,9 @@ public ActionbarTitleAnimation createActionbarTitleAnimation(FrameSequence text)
 
 ## Sending Animations
 To send an animation to a player, it looks exactly the same as regular title objects. Using the `.send(player)` method will send it to the specified player, but the `.broadcast()` method will send it to all players on the server.
+
+```` java
+public void bc(TitleAnimation animation) {
+    animation.broadcast();
+}
+````
