@@ -69,3 +69,6 @@ Here's what these values do for each type of animation:
  * **Hovering title animation** - The amount of ticks it takes for the title to fade out of view.
  * **Actionbar title** - This does the same as stay.
  * **Tabmenu title** - This does the same as stay.
+
+#### Example
+![Example animation](http://i.imgur.com/KFgC8V1.gif)
