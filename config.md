@@ -21,6 +21,9 @@ welcome_message:
   first-join:
     title: '&5Welcome to MyServer {PLAYER}'
     subtitle: '&dHope you will enjoy your stay here!'
+number-format:
+  enabled: true
+  format: '#,###.##'
 ````
 * **usingConfig** - This field toggles the use of the inbuilt features on and off. If you are not going to use this plugin with the use of other plugins and/or don't want to see any of the messages that TitleManagers shows to the player, then set this field to `false` otherwise keep it at true.
 * **config-version** - This field is never to be edited and will result in a wipe of your config, if edited or removed.
@@ -35,5 +38,8 @@ welcome_message:
  * **fadeOut** - Sets the amount of time for which the message stays on the player's screen, calculated in ticks (20 times a second)
  * **first-join** - This title will only be shown to new players.
   * **title/subtitle** - Allows you to change the message shown to the player on their first join.
+* **number-format** - This section contains everything to do with formatting of numbers in the titles.
+  * **enabled** - This turns this section on or off.
+  * **format** - The format of which the numbers are displayed.
 
 **NOTE**: Adding animation:NAME-OF-ANIMATION will display the given animation instead.
