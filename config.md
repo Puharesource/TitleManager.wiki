@@ -5,7 +5,7 @@ The default config allows you to show static text, to the player. With the use o
 Underneath, you can see a copy of the default config.
 ````
 usingConfig: true
-config-version: 1
+config-version: 2
 
 tabmenu:
   enabled: true
