@@ -25,21 +25,23 @@ number-format:
   enabled: true
   format: '#,###.##'
 ````
-* **usingConfig** - This field toggles the use of the inbuilt features on and off. If you are not going to use this plugin with the use of other plugins and/or don't want to see any of the messages that TitleManagers shows to the player, then set this field to `false` otherwise keep it at true.
-* **config-version** - This field is never to be edited and will result in a wipe of your config, if edited or removed.
-* **tabmenu** - The tabmenu is the player list that is shown whenever you hold the `TAB` key in-game. This section will allow you to add a header / footer, to the player's tabmenu.
- * **enabled** - Turns this feature on or off.
- * **header/footer** - Allows you to change the message shown to the player in the tabmenu. To add multiple lines put \n in your message to split it.
-* **welcome_message** - Welcome message allows you to show a message once a player joins the server, in the middle of the player's screen.
- * **enabled** - Turns this feature on or off.
- * **title/subtitle** - Allows you to change the message shown to the player on join.
- * **fadeIn** - Sets how long it takes for message to fade onto the player's screen, calculated in ticks (20 times a second).
- * **stay** - Sets how long it takes for the message to fade off of the player's screen, calculated in ticks (20 times a second).
- * **fadeOut** - Sets the amount of time for which the message stays on the player's screen, calculated in ticks (20 times a second)
- * **first-join** - This title will only be shown to new players.
-  * **title/subtitle** - Allows you to change the message shown to the player on their first join.
-* **number-format** - This section contains everything to do with formatting of numbers in the titles.
-  * **enabled** - This turns this section on or off.
-  * **format** - The format of which the numbers are displayed.
 
+| Field Parent | Field Child | Description |
+|--------------|-------------|-------------|
+| usingConfig | (None) | This field toggles the use of the inbuilt features on and off. If you are not going to use this plugin with the use of other plugins and/or don't want to see any of the messages that TitleManagers shows to the player, then set this field to `false` otherwise keep it at true. |
+| config-version | (None) | This field is never to be edited and will result in a wipe of your config, if edited or removed. |
+| tabmenu | (None) | The tabmenu is the player list that is shown whenever you hold the `TAB` key in-game. This section will allow you to add a header / footer, to the player's tabmenu. |
+| tabmenu | enabled | Turns this feature on or off |
+| tabmenu | header/footer | Allows you to change the message shown to the player in the tabmenu. To add multiple lines put \n in your message to split it. |
+| welcome_message | (None) | Welcome message allows you to show a message once a player joins the server, in the middle of the player's screen. |
+| welcome_message | enabled | Turns this feature on or off. |
+| welcome_message | title/subtitle | Allows you to change the message shown to the player on join. |
+| welcome_message | fadeIn | Sets how long it takes for message to fade onto the player's screen, calculated in ticks (20 times a second). |
+| welcome_message | stay | Sets how long it takes for the message to fade off of the player's screen, calculated in ticks (20 times a second). |
+| welcome_message | fadeOut | Sets the amount of time for which the message stays on the player's screen, calculated in ticks (20 times a second) |
+| welcome_message | first-join | This title will only be shown to new players. |
+| first-join | title/subtitle | Allows you to change the message shown to the player on their first join. |
+| number-format | (None) | This section contains everything to do with formatting of numbers in the titles. |
+| number-format | enabled | This turns this section on or off. |
+| number-format | format | The format of which the numbers are displayed. |
 **NOTE**: Adding animation:NAME-OF-ANIMATION will display the given animation instead.
