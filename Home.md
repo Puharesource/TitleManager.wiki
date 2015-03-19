@@ -1,3 +1,11 @@
 # TitleManager Wiki!
 
+![Header](http://i.imgur.com/KZqUU07.png)
+
 Welcome to the wiki page! Look in the sidebar to the right, for more information.
+***
+Do you want to send a bug report or a feature request? Go to the [issue tracker](https://github.com/Puharesource/TitleManager/issues).
+
+| Admin Help | Developer Help |
+|------------|----------------|
+| How do I configure the plugin [config.yml](https://github.com/Puharesource/TitleManager/wiki/config) file? | How do I access the [API](https://github.com/Puharesource/TitleManager/wiki/API)? |
