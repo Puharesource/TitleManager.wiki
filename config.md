@@ -5,25 +5,31 @@ The default config allows you to show static text, to the player. With the use o
 Underneath, you can see a copy of the default config.
 ````
 usingConfig: true
-config-version: 2
-
+config-version: 3
 tabmenu:
   enabled: true
-  header: '&3MyServer'
-  footer: 'animation:test1'
+  header: '&7Puharesource''s\n&7Test Server'
+  footer: animation:footer
 welcome_message:
   enabled: true
-  title: '&5Welcome back {PLAYER}!'
-  subtitle: '&dTo sweggy mc sweg!'
+  title: '&7Welcome back &a{PLAYER}&7!'
+  subtitle: '&7To my server'
   fadeIn: -1
   stay: -1
   fadeOut: -1
   first-join:
-    title: '&5Welcome to MyServer {PLAYER}'
-    subtitle: '&dHope you will enjoy your stay here!'
+    title: '&7Welcome to Puharesource''s Test Server'
+    subtitle: '&a{PLAYER}'
+actionbar-welcome:
+  enabled: true
+  message: '&a&lWelcome!'
+  first-join:
+    message: '&2&lWelcome It''s your first time!'
 number-format:
   enabled: true
   format: '#,###.##'
+date-format:
+  format: EEE, dd MMM yyyy HH:mm:ss z
 ````
 
 | Field Parent | Field Child | Description |
