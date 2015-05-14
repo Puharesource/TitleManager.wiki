@@ -7,4 +7,4 @@
 * /tm **animations** - Lists the amount of animations currently loaded.
 
 **NOTE**: Putting animation:NAME-OF-ANIMATION, will display the given animation instead.
-**NOTE2**: Adding -fadeIn=AMOUNT and/or -stay=AMOUNT and/or -fadeOut=AMOUNT in front of the entered text, when using /tm bc & /tm msg, you can add change the time of which the title is shown on the player(s) screen(s). 
+-**NOTE2**: Adding -fadeIn=AMOUNT and/or -stay=AMOUNT and/or -fadeOut=AMOUNT in front of the entered text, when using /tm bc & /tm msg, you can add change the time of which the title is shown on the player(s) screen(s). 
