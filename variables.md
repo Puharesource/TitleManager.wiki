@@ -15,6 +15,7 @@ These variables are as followed:
 * **{GROUP}** - The group name of the player. (Requires Vault)
 * **{BALANCE}** - The current amount of money the player has. (Requires Vault)
 * **{SAFE-ONLINE}** - Displays the amount of "non-vanished" players. (Required Essentials OR VanishNoPacket)
+
 * **{EZRL.RANKPREFIX}** - Displays the EZRL rank prefix. (Required EZRanksLite)
 * **{EZRL.RANKUPPREFIX}** - Displays the EZRL rankup prefix. (Required EZRanksLite)
 * **{EZRL.CURRENTRANK}** - Displays the EZRL current rank. (Required EZRanksLite)
@@ -23,3 +24,6 @@ These variables are as followed:
 * **{EZRL.PROGRESS}** - Displays the EZRL progress. (Required EZRanksLite)
 * **{EZRL.PROGRESSBAR}** - Displays the EZRL progressbar. (Required EZRanksLite)
 * **{EZRL.NEEDED}** - Displays the EZRL needed money. (Required EZRanksLite)
+
+* **{BUNGEECORD-ONLINE}** - Displays the combined player count of all servers behind BungeeCord. (Required BungeeCord)
+* **{ONLINE:YourServerHere}** - Displays the player count of the given player (Replace YourServerHere with the bungeecord server name). (Required BungeeCord)
