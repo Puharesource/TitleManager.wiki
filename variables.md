@@ -27,3 +27,4 @@ These variables are as followed:
 
 * **{BUNGEECORD-ONLINE}** - Displays the combined player count of all servers behind BungeeCord. (Required BungeeCord)
 * **{ONLINE:YourServerHere}** - Displays the player count of the given player (Replace YourServerHere with the bungeecord server name). (Required BungeeCord)
+* **{SERVER}** - Displays the current server's BungeeCord name. (Required BungeeCord)
