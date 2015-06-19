@@ -2,6 +2,8 @@
 TitleManager provides you with a ton of variables for your titles and headers alike.
 These variables are as followed:
 
+For more variables (placeholders) download the plugin [Clips PlaceholderAPI](https://www.spigotmc.org/resources/clips-placeholderapi.6245/) and enjoy its many placeholders in use!
+
 * **{PLAYER}** - The username
 * **{DISPLAYNAME}** - The display name (nickname)
 * **{STRIPPEDIDSPLAYNAME}** - The display name (nickname) without colors.
