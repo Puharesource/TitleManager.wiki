@@ -59,3 +59,4 @@ disabled-variables:
 | number-format | format | The format of which the numbers are displayed. |
 | disabled-variables | (None) | Allows you to turn off variables, so that they may be displayed in the titles as raw text instead. E.g. {BALANCE} could be disabled, therefor showing {BALANCE} in the title instead of the actual balance of the player. |
 **NOTE**: Adding animation:NAME-OF-ANIMATION will display the given animation instead.
+**Issues with Unicode / UTF-8 characters?**: Have a look at https://github.com/Puharesource/TitleManager/wiki/Unicode---UTF-8-characters-for-TitleManager
