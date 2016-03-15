@@ -22,4 +22,4 @@ You'll have to add the parameter `-Dfile.encoding=UTF-8` to your launch script, 
 
 **Example #1** `java -jar spigot.jar` would be `java -Dfile.encoding=UTF-8 -jar spigot.jar`
 
-**Example #2** `java -Xms=256M -Xmx=1024M spigot.jar` would be `java -Xms=256M -Xms=1024M -Dfile.encoding=UTF-8 spigot.jar`
+**Example #2** `java -Xms=256M -Xmx=1024M -jar spigot.jar` would be `java -Xms=256M -Xms=1024M -Dfile.encoding=UTF-8 -jar spigot.jar`
