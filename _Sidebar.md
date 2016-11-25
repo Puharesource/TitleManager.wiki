@@ -9,8 +9,8 @@
 * **v2.0.0**
  * [[Configuration Examples|config-2.0.0]]
  * [[Animation Examples|animations-2.0.0]]
- * [[Commands|commands-2.0.0]]
- * [[Permission Nodes|permissions-2.0.0]]
+ * [[Commands|commands]]
+ * [[Permission Nodes|permissions]]
  * [[Placeholders|placeholders]]
 
 ### Developers
