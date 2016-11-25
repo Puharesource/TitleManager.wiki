@@ -1,7 +1,7 @@
 # Animation Configuration Examples
 The animations are located in the TitleManager plugin folder located in `plugins/TitleManager/animations.yml` file.
 The default `animations.yml` looks as follows:
-````
+````yaml
 test1:
   frames:
   - '[5;5;0]&b&d-&b---------'
