@@ -7,6 +7,11 @@
  * [[Permission Nodes|permissions]]
  * [[Variables|variables]]
 * **v2.0.0**
+ * [[Configuration Examples|config-2.0.0]]
+ * [[Animation Examples|animations-2.0.0]]
+ * [[Commands|commands-2.0.0]]
+ * [[Permission Nodes|permissions-2.0.0]]
+ * [[Placeholders|placeholders]]
 
 ### Developers
 * **v1.5.X**
@@ -15,3 +20,4 @@
  * [[Actionbar Object|api-actionbar]]
  * [[Animations|api-animations]]
 * **v2.0.0**
+ * [[The API|api-2.0.0]]
