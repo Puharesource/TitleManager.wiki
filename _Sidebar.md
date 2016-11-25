@@ -9,7 +9,7 @@
 * **v2.0.0**
  * [[Configuration Examples|config-2.0.0]]
  * [[Animation Examples|animations-2.0.0]]
- * [[Animation Examples|scripts]]
+ * [[Script Examples|scripts]]
  * [[Commands|commands]]
  * [[Permission Nodes|permissions]]
  * [[Placeholders|placeholders]]
