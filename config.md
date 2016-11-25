@@ -3,7 +3,7 @@
 ### Default config
 The default config allows you to show static text, to the player. With the use of the Title messages, Actionbar Title messages and the tabmenu header and footer.
 Underneath, you can see a copy of the default config.
-````
+````yaml
 usingConfig: true
 config-version: 3
 using-bungeecord: false
