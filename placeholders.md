@@ -1,0 +1,31 @@
+# Placeholders
+TitleManager provides you with a ton of placeholders for your titles, headers and alike.
+These variables are as followed:
+
+For more variables (placeholders) download the plugin [Clips PlaceholderAPI](https://www.spigotmc.org/resources/clips-placeholderapi.6245/) and enjoy its many placeholders in use!
+
+#### Normal Variables
+
+| Variable              | Description |
+| ----------------------| ----------- |
+| %{player}             | The player's username. |
+| %{displayname}        | The player's display name (nickname). |
+| %{strippeddisplayname}| The player's displayname (nickname), without colors. |
+| %{world}              | The current name of the world that the player is in. |
+| %{world-time}         | The current time of the world the player is in. |
+| %{world-online}       | The current amount of players in the world the player is in. |
+| %{online}             | The current amount of players on the server. |
+| %{max}                | The max amount of players on the server. |
+| %{server-time}        | The current time of the server. |
+| %{ping}               | The player's ping. |
+| %{group}              | The primary group name of the player. *(requires vault)* |
+| %{balance}            | The player's balance. |
+| %{safe-online}        | The amount of online player's without vanished players. (Requires Essentials, VanishNoPacket and / or SuperVanish) |
+
+#### BungeeCord Variables
+
+| Variable                | Description |
+| ------------------------| ----------- |
+| %{bungeecord-online}    | Displays the combined player count of all servers behind BungeeCord. |
+| %{online:YourServerHere}| Displays the player count of the given server. (Replace YourServerHere with the bungeecord server name) |
+| %{server}               | Displays the current server's BungeeCord name. |
