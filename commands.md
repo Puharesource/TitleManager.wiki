@@ -1,25 +1,144 @@
-# Commands
+<h1 align="center">
+    Commands
+</h1>
 
-Example command: `/tm subcmd -paramter1 -paramter2=value argument1 argument2`
+All commands start with either `/tm` or `/titlemanager`  
 
-| Root CMD | Sub CMD | Arguments | parameters | Description |
-|----------|---------|-----------|------------|-------------|
-| /tm | reload     | (none)             | (none) | Reloads the configuration file. |
-| /tm | bc         | <message>          | silent, fadein, stay, fadeout, world, bungee, radius | Sends a title message to everyone on the server, put `<nl>` or `{nl}` or `%nl%` inside the message, to add a subtitle. |
-| /tm | msg        | <player> <message> | silent, fadein, stay, fadeout, bungee                | Sends a title message to the specified player, put `<nl>` or `{nl}` or `%nl%` inside of the message, to add a subtitle. |
-| /tm | abc        | <message>          | silent, world, bungee, radius                        | Sends an actionbar title message to everyone on the server. |
-| /tm | amsg       | <player> <message> | silent, bungee                                       | Sends an actionbar title message to the specified player. |
-| /tm | animations | (none)             | (none)                                               | Lists all currently loaded animations. |
+`<argument>` is a required argument.  
+`[argument]` is an optional argument.  
 
-**NOTE**: Putting animation:NAME-OF-ANIMATION, will display the given animation instead.
+Adding `%{placeholder}` or `%{placeholder:parameter}` will replace the given placeholder with its respected value.  
+Adding `${animation}` will replace the animation in the message with the given animation.  
+Adding `${script:input}` will replace the script and input value with a generated animation.  
 
-### Parameters
-| Parameter | Example | Description|
-|-----------|---------|------------|
-| -silent   | `-silent`                       | Makes it so that the command won't return any response text. (Useful for voting commands as the console won't be spammed by messages anymore.) |
-| -fadein   | `-fadein=20`                    | Sets the fade in time in ticks of a hovering message. |
-| -stay     | `-stay=40`                      | Sets the stay time in ticks of a hovering message.   |
-| -fadeout  | `-fadeout=20`                   | Sets the fade out time in ticks of a hovering message. |
-| -world    | `-world=world_nether`           | Sends the message to the specified world. |
-| -bungee   | `-bungee` or `-bungee=myserver` | Sends the message to the specified server or to all servers behind BungeeCord. |
-| -radius   | `-radius=20`                    | Sends a message to all servers within the specified radius. |
+---
+
+Broadcast
+---------
+**Format:** `/tm bc [parameters] <message>` or `/tm broadcast [parameters] <message>`
+
+**Arguments:**  
+`[parameters]` - The additional parameters.  
+`<message>` - The message to be shown.
+
+**Supported parameters**:
+- silent
+- fadein
+- stay
+- fadeout
+- radius
+- world
+
+**Description:**  
+Sends a title message to everyone on the server, put `<nl>`, `{nl}` or `%nl%` inside the message, to add a subtitle.
+
+Actionbar Broadcast
+-------------------
+**Format:** `/tm abc [parameters] <message>` or `/tm abroadcast [parameters] <message>`
+
+**Supported parameters**:
+- silent
+- radius
+- world
+
+**Description:**  
+Sends an actionbar message to the specified player.
+
+### Message
+**Format:** `/tm msg [parameters] <player> <message>` or `/tm message [parameters] <player> <message>`
+
+**Arguments:**  
+`[parameters]` - The additional parameters.  
+`<player>` - The player the message should be sent to.
+`<message>` - The message to be shown.
+
+**Supported parameters**:
+- silent
+- fadein
+- stay
+- fadeout
+
+**Description:**  
+Sends a title message to the specified player, put `<nl>` or `{nl}` or `%nl%` inside of the message, to add a subtitle.
+
+Message
+-------
+**Format:** `/tm amsg [parameters] <player> <message>` or `/tm amessage [parameters] <player> <message>`
+
+**Arguments:**  
+`[parameters]` - The additional parameters.  
+`<player>` - The player the message should be sent to.  
+`<message>` - The message to be shown.
+
+**Supported parameters**:
+- silent
+
+**Description:**  
+Sends a title message to the specified player, put `<nl>` or `{nl}` or `%nl%` inside of the message, to add a subtitle.
+
+Animations
+----------
+**Format:** `/tm animations`
+
+**Description:**  
+Lists all currently loaded animations.
+
+Scripts
+-------
+**Format:** `/tm scripts`
+
+**Description:**  
+Lists all currently loaded scripts.
+
+Reload
+------
+**Format:** `/tm reload`
+
+**Description:**  
+Reloads the configuration file, animations and scripts.
+
+<h1 align="center">
+    Parameters
+</h1>
+
+Silent
+------
+**Format:** `-silent`  
+
+Makes it so that the command won't return any response text.  
+(Useful for voting commands as the console won't be spammed by messages anymore.)
+
+Fade in
+-------
+**Format:** `-fadein=ticks`  
+**Example:** `-fadein=20` Will set the fade-in time to 20 ticks (1 second).  
+
+Sets the fade-in time it takes for the title to fade onto the screen (measured in ticks).
+
+Stay
+----
+**Format:** `-stay=ticks`  
+**Example:** `-stay=40` Will set the stay time to 40 ticks (2 seconds).  
+
+Sets the stay time it takes for the title to stay on the screen (measured in ticks).
+
+Fade out
+--------
+**Format:** `-fadeout=ticks`  
+**Example:** `-fadeout=20` Will set the fade-in time to 20 ticks (1 second).  
+
+Sets the fade-in time it takes for the title to fade off of the screen (measured in ticks).
+
+World
+-----
+**Format:** `-world` or `-world=worldname`  
+**Example:** `-world=PlotWorld`  
+
+Limits broadcasts to the given world, if no world is chosen and the sender is a player, the world will be the world the player is currently located in.
+
+Radius
+------
+**Format:** `-radius=radius`  
+**Example:** `-radius=10`  
+
+Limits broadcasts to the given amount of blocks around of the sending player. If the sender is not a player, then this parameter doesn't do anything.
