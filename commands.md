@@ -49,8 +49,8 @@ Sends an actionbar message to the specified player.
 
 **Arguments:**  
 `[parameters]` - The additional parameters.  
-`<player>` - The player the message should be sent to.
-`<message>` - The message to be shown.
+`<player>` - The player the message should be sent to.  
+`<message>` - The message to be shown.  
 
 **Supported parameters**:
 - silent
