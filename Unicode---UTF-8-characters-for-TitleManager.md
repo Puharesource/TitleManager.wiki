@@ -11,7 +11,9 @@ To fix the issue, you'll have to save your file with the file encoding `UTF-8`, 
 `Edit > Select Encoding > UTF-8`
 
 ##### Notepad++
-`Encoding > Encode in UTF-8`
+`Encoding > Encode in UTF-8`  
+or  
+`Encoding > Convert to UTF-8`
 
 If the above method didn't work, then try the below method.
 
