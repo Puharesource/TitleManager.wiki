@@ -1,60 +1,60 @@
 # Animation Configuration Examples
-The animations are located in the TitleManager plugin folder located in `plugins/TitleManager/animations.yml` file.
-The default `animations.yml` looks as follows:
-````yaml
-test1:
-  frames:
-  - '[5;5;0]&b&d-&b---------'
-  - '[0;2;0]&b-&d-&b--------'
-  - '[0;2;0]&b--&d-&b-------'
-  - '[0;2;0]&b---&d-&b------'
-  - '[0;2;0]&b----&d-&b-----'
-  - '[0;2;0]&b-----&d-&b----'
-  - '[0;2;0]&b------&d-&b---'
-  - '[0;2;0]&b-------&d-&b--'
-  - '[0;2;0]&b--------&d-&b-'
-  - '[0;5;0]&b---------&d-&b'
-  - '[0;2;0]&b--------&d-&b-'
-  - '[0;2;0]&b-------&d-&b--'
-  - '[0;2;0]&b------&d-&b---'
-  - '[0;2;0]&b-----&d-&b----'
-  - '[0;2;0]&b----&d-&b-----'
-  - '[0;2;0]&b---&d-&b------'
-  - '[0;2;0]&b--&d-&b-------'
-  - '[0;2;0]&b-&d-&b--------'
-  - '[0;5;5]&b&d-&b---------'
-test2:
-  frames:
-  - '[5;5;0]&b---------&d-&b'
-  - '[0;2;0]&b--------&d-&b-'
-  - '[0;2;0]&b-------&d-&b--'
-  - '[0;2;0]&b------&d-&b---'
-  - '[0;2;0]&b-----&d-&b----'
-  - '[0;2;0]&b----&d-&b-----'
-  - '[0;2;0]&b---&d-&b------'
-  - '[0;2;0]&b--&d-&b-------'
-  - '[0;2;0]&b-&d-&b--------'
-  - '[0;5;0]&b&d-&b---------'
-  - '[0;2;0]&b-&d-&b--------'
-  - '[0;2;0]&b--&d-&b-------'
-  - '[0;2;0]&b---&d-&b------'
-  - '[0;2;0]&b----&d-&b-----'
-  - '[0;2;0]&b-----&d-&b----'
-  - '[0;2;0]&b------&d-&b---'
-  - '[0;2;0]&b-------&d-&b--'
-  - '[0;2;0]&b--------&d-&b-'
-  - '[0;5;5]&b---------&d-&b'
+The animations are located under `plugins/TitleManager/animations/`
+
+## Examples
+
+![Example animation](http://i.imgur.com/KFgC8V1.gif)
+
+### left-to-right.txt
 ````
-The animations are setup by multiple things, these things are: The animation name, the frames, and the timings for each frame.
+[0;5;0]&7&b-&7---------
+[0;2;0]&7-&b-&7--------
+[0;2;0]&7--&b-&7-------
+[0;2;0]&7---&b-&7------
+[0;2;0]&7----&b-&7-----
+[0;2;0]&7-----&b-&7----
+[0;2;0]&7------&b-&7---
+[0;2;0]&7-------&b-&7--
+[0;2;0]&7--------&b-&7-
+[0;5;0]&7---------&b-&7
+[0;2;0]&7--------&b-&7-
+[0;2;0]&7-------&b-&7--
+[0;2;0]&7------&b-&7---
+[0;2;0]&7-----&b-&7----
+[0;2;0]&7----&b-&7-----
+[0;2;0]&7---&b-&7------
+[0;2;0]&7--&b-&7-------
+[0;2;0]&7-&b-&7--------
+````
 
-* **test1/test2** - Are 2 custom animations, they define the names for the animations.
- * **frames** - Each line starts with a timing and the text afterwards.
+### right-to-left.txt
+````
+[0;5;0]&7---------&b-&7
+[0;2;0]&7--------&b-&7-
+[0;2;0]&7-------&b-&7--
+[0;2;0]&7------&b-&7---
+[0;2;0]&7-----&b-&7----
+[0;2;0]&7----&b-&7-----
+[0;2;0]&7---&b-&7------
+[0;2;0]&7--&b-&7-------
+[0;2;0]&7-&b-&7--------
+[0;5;0]&7&b-&7---------
+[0;2;0]&7-&b-&7--------
+[0;2;0]&7--&b-&7-------
+[0;2;0]&7---&b-&7------
+[0;2;0]&7----&b-&7-----
+[0;2;0]&7-----&b-&7----
+[0;2;0]&7------&b-&7---
+[0;2;0]&7-------&b-&7--
+[0;2;0]&7--------&b-&7-
+````
 
-### The timings
+#### Naming
+The name of the animation is given by whatever comes before `.txt` in the file name.
 
-Timings are in front of each frame. They look as followed:
+#### Timings
 
-`[fadeIn;stay;fadeOut]`
+All lines (frames) in an animation start with `[fadeIn;stay;fadeOut]`
 
 Here's what these values do for each type of animation:
 * **fadeIn**
@@ -69,6 +69,3 @@ Here's what these values do for each type of animation:
  * **Hovering title animation** - The amount of ticks it takes for the title to fade out of view.
  * **Actionbar title** - This does the same as stay.
  * **Tabmenu title** - This does the same as stay.
-
-#### Example
-![Example animation](http://i.imgur.com/KFgC8V1.gif)
