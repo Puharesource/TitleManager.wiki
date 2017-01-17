@@ -1,12 +1,12 @@
 # Placeholders
 TitleManager provides you with a ton of placeholders for your titles, headers and alike.
-These variables are as followed:
+These placeholders are as followed:
 
-For more variables (placeholders) download the plugin [Clips PlaceholderAPI](https://www.spigotmc.org/resources/clips-placeholderapi.6245/) and enjoy its many placeholders in use!
+For more placeholders download the plugin [Clips PlaceholderAPI](https://www.spigotmc.org/resources/clips-placeholderapi.6245/) and enjoy its many placeholders in use!
 
-#### Normal Variables
+#### Normal Placeholders
 
-| Variable              | Description |
+| Placeholder           | Description |
 | ----------------------| ----------- |
 | %{player}             | The player's username. |
 | %{displayname}        | The player's display name (nickname). |
@@ -24,9 +24,9 @@ For more variables (placeholders) download the plugin [Clips PlaceholderAPI](htt
 | %{balance}            | The player's balance. |
 | %{safe-online}        | The amount of online player's without vanished players. (Requires Essentials, VanishNoPacket and / or SuperVanish) |
 
-#### BungeeCord Variables
+#### BungeeCord Placeholders
 
-| Variable                | Description |
+| Placeholders            | Description |
 | ------------------------| ----------- |
 | %{bungeecord-online}    | Displays the combined player count of all servers behind BungeeCord. |
 | %{online:YourServerHere}| Displays the player count of the given server. (Replace YourServerHere with the bungeecord server name) |
