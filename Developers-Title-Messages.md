@@ -24,7 +24,13 @@ api.sendSubtitleWithPlaceholders(player, "My message");
 ```
 
 ## Clearing titles before their stay time is over
+Individually
 ```java
 api.clearTitle(player);
 api.clearSubtitle(player);
+```
+
+At the same time
+```java
+api.clearTitles(player);
 ```
