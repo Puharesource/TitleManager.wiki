@@ -9,4 +9,4 @@ Do you want to send a bug report or a feature request? Go to the [issue tracker]
 | Admin Help | Developer Help |
 |------------|----------------|
 | How to configure the plugin | How to integrate TitleManager into your plugin |
-| How do I configure the plugin [config.yml](https://github.com/Puharesource/TitleManager/wiki/config) file? | How do I access the [API](https://github.com/Puharesource/TitleManager/wiki/API)? |
+| How do I configure the plugin [config.yml](https://github.com/Puharesource/TitleManager/wiki/config) file? | How do I access the [API](https://github.com/Puharesource/TitleManager/wiki/Developers---Getting-Started)? |
