@@ -1,4 +1,4 @@
-# Getting the dependency
+## Getting the dependency
 You can get the latest dependencies by going over to JitPack here: https://jitpack.io/#Puharesource/TitleManager  
 
 Example for Gradle:
@@ -15,7 +15,7 @@ Example for Maven
 </dependency>
 ```
 
-# plugin.yml
+## plugin.yml
 If your plugin can't run without TitleManager add the following line to your plugin.yml file.  
 ```yaml
 depend: [TitleManager]
