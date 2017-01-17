@@ -1,24 +1,16 @@
 ### Users
 * [Download / Forums](http://www.spigotmc.org/resources/titlemanager.1049/)
-* **v1.5.X**
- * [[Configuration Examples|config]]
- * [[Animation Examples|animation-config]]
- * [[Commands|commands]]
- * [[Permission Nodes|permissions]]
- * [[Variables|variables]]
-* **v2.0.0**
- * [[Configuration Examples|config-2.0.0]]
- * [[Animation Examples|animations-2.0.0]]
- * [[Script Examples|scripts]]
- * [[Commands|commands]]
- * [[Permission Nodes|permissions]]
- * [[Placeholders|placeholders]]
+* [[Configuration Examples|config]]
+* [[Animation Examples|animation-config]]
+* [[Script Examples|scripts]]
+* [[Commands|commands]]
+* [[Permission Nodes|permissions]]
+* [[Placeholders|placeholders]]
 
 ### Developers
-* **v1.5.X**
- * [[Title Object|api-title]]
- * [[Tab Object|api-tab]]
- * [[Actionbar Object|api-actionbar]]
- * [[Animations|api-animations]]
-* **v2.0.0**
- * [[The API|api-2.0.0]]
+* [[Getting started|Developers---Getting-Started]]
+* [JavaDoc](https://jitpack.io/com/github/Puharesource/TitleManager/2.0.0/javadoc/)
+* [[Title messages|Developers-Title-Messages]]
+* [[Actionbar messages|Developers-Actionbar-Messages]]
+* [[Player list header and footer|Developers-Player-List-Header-And-Footer]]
+* [[Scoreboard|Developers-Scoreboard]]
