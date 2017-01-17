@@ -1,5 +1,5 @@
 ## Description
-The player list header and footer is the header and footer shown above and underneath the player list, on the player's screen when holding the key `TAB` on their keyboard.
+The player list header and footer is the text shown above and underneath the player list, on the player's screen when holding the key `TAB` on their keyboard.
 
 ## Setting the header and footer
 Without placeholders
