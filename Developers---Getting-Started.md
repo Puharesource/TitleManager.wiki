@@ -1,15 +1,33 @@
 ## Getting the dependency
-You can get the latest dependencies by going over to JitPack here: https://jitpack.io/#Puharesource/TitleManager  
+You can get the latest snapshot releases by going over to JitPack here: https://jitpack.io/#Puharesource/TitleManager, but if you want to get official release go with the following repository and dependencies.  
 
+#### The Repository
 Example for Gradle:
 ```groovy
-compile group: 'com.github.Puharesource', name: 'TitleManager', version: '2.0.0'
+maven {
+    name 'puharesource-repo'
+    url 'http://repo.puha.io/nexus/content/repositories/releases/'
+}
+```
+
+Example for Maven:
+```xml
+<repository>
+  <id>puha-repo</id>
+  <url>http://repo.puha.io/nexus/content/repositories/releases/</url>
+</repository>
+```
+
+### The dependency
+Example for Gradle:
+```groovy
+compile group: 'io.puharesource.mc', name: 'TitleManager', version: '2.0.0'
 ```  
 
 Example for Maven
 ```xml
 <dependency>
-   <groupId>com.github.Puharesource</groupId>
+   <groupId>io.puharesource.mc</groupId>
    <artifactId>TitleManager</artifactId>
    <version>2.0.0</version>
 </dependency>
