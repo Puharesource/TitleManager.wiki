@@ -1,4 +1,4 @@
-## Getting the dependency
+### Getting the dependency
 You can get the latest snapshot releases by going over to JitPack here: https://jitpack.io/#Puharesource/TitleManager, but if you want to get official release go with the following repository and dependencies.  
 
 #### The Repository
@@ -18,7 +18,7 @@ Example for Maven:
 </repository>
 ```
 
-### The dependency
+#### The dependency
 Example for Gradle:
 ```groovy
 compile group: 'io.puharesource.mc', name: 'TitleManager', version: '2.0.0'
@@ -33,7 +33,7 @@ Example for Maven
 </dependency>
 ```
 
-## plugin.yml
+### plugin.yml
 If your plugin can't run without TitleManager add the following line to your plugin.yml file.  
 ```yaml
 depend: [TitleManager]
@@ -47,7 +47,7 @@ soft-depend: [TitleManager]
 # Getting the API instance
 Once you want to use TitleManager's API, you'll need an instance of `TitleManagerAPI`, which carries all of the methods available for TitleManager. I suggest getting the instance once you load your plugin and store it somewhere easily accessible, for this example I'll however just be storing it locally in the `onEnable` method.
 
-#### Java
+##### Java
 ```java
 @Override
 public void onEnable() {
@@ -55,7 +55,7 @@ public void onEnable() {
 }
 ```
 
-#### Kotlin
+##### Kotlin
 For kotlin I suggest using the `lazy` delegate for storing the instance of TitleManager globally.  
 ```kotlin
 val titleManagerAPI : TitleManagerAPI by lazy { Bukkit.getServer().pluginManager.getPlugin("TitleManager") }
