@@ -14,7 +14,7 @@ For more placeholders download the plugin [Clips PlaceholderAPI](https://www.spi
 | %{world}              | The current name of the world that the player is in. |
 | %{world-time}         | The current time of the world the player is in. |
 | %{12h-world-time}     | The current time of the world the player is in, in a 12 hour format. |
-| %{24h-world-time      | The current time of the world the player is in, in a 24 hour format. |
+| %{24h-world-time}     | The current time of the world the player is in, in a 24 hour format. |
 | %{world-online}       | The current amount of players in the world the player is in. |
 | %{online}             | The current amount of players on the server. |
 | %{max}                | The max amount of players on the server. |
