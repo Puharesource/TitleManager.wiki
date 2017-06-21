@@ -58,14 +58,14 @@ All lines (frames) in an animation start with `[fadeIn;stay;fadeOut]`
 
 Here's what these values do for each type of animation:
 * **fadeIn**
- * **Hovering title animation** - The amount of ticks it takes for the title to fade into view.
- * **Actionbar title** - This does the same as stay.
- * **Tabmenu title** - This does the same as stay.
+  * **Hovering title animation** - The amount of ticks it takes for the title to fade into view.
+  * **Actionbar title** - This does the same as stay.
+  * **Tabmenu title** - This does the same as stay.
 * **stay**
- * **Hovering title animation** - The amount of ticks the title stays on screen.
- * **Actionbar title** - The amount of ticks the title stays on screen.
- * **Tabmenu title** - The amount of ticks the title stays on screen.
+  * **Hovering title animation** - The amount of ticks the title stays on screen.
+  * **Actionbar title** - The amount of ticks the title stays on screen.
+  * **Tabmenu title** - The amount of ticks the title stays on screen.
 * **fadeOut**
- * **Hovering title animation** - The amount of ticks it takes for the title to fade out of view.
- * **Actionbar title** - This does the same as stay.
- * **Tabmenu title** - This does the same as stay.
+  * **Hovering title animation** - The amount of ticks it takes for the title to fade out of view.
+  * **Actionbar title** - This does the same as stay.
+  * **Tabmenu title** - This does the same as stay.
