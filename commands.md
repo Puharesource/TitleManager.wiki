@@ -61,7 +61,7 @@ Sends an actionbar message to the specified player.
 **Description:**  
 Sends a title message to the specified player, put `<nl>` or `{nl}` or `%nl%` inside of the message, to add a subtitle.
 
-Message
+Actionbar Message
 -------
 **Format:** `/tm amsg [parameters] <player> <message>` or `/tm amessage [parameters] <player> <message>`
 
@@ -75,6 +75,13 @@ Message
 
 **Description:**  
 Sends a title message to the specified player, put `<nl>` or `{nl}` or `%nl%` inside of the message, to add a subtitle.
+
+Scoreboard toggle
+------
+**Format:** `/tm sb toggle`
+
+**Description:**  
+Toggles the scoreboard on and off.
 
 Animations
 ----------
