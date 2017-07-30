@@ -8,6 +8,7 @@
 | titlemanager.command.amessage   | /tm amsg <player> <message> |
 | titlemanager.command.animations | /tm animations              |
 | titlemanager.command.scripts    | /tm scripts                 |
+| titlemanager.command.scoreboard | /tm sb toggle               |
 
 # Other permissions
 | Permission | Description |
