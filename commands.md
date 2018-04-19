@@ -42,9 +42,10 @@ Actionbar Broadcast
 - world
 
 **Description:**  
-Sends an actionbar message to the specified player.
+Sends an actionbar message to everyone on the server.
 
-### Message
+Message
+-------------------
 **Format:** `/tm msg [parameters] <player> <message>` or `/tm message [parameters] <player> <message>`
 
 **Arguments:**  
@@ -74,9 +75,9 @@ Actionbar Message
 - silent
 
 **Description:**  
-Sends a title message to the specified player, put `<nl>` or `{nl}` or `%nl%` inside of the message, to add a subtitle.
+Sends an actionbar message to the specified player.
 
-Scoreboard toggle
+Scoreboard Toggle
 ------
 **Format:** `/tm sb toggle`
 
@@ -104,9 +105,7 @@ Reload
 **Description:**  
 Reloads the configuration file, animations and scripts.
 
-<h1 align="center">
-    Parameters
-</h1>
+**Supported parameters**:
 
 Silent
 ------
