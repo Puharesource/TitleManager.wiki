@@ -9,7 +9,7 @@
 
 ### Developers
 * [[Getting started|Developers---Getting-Started]]
-* [JavaDoc](https://jitpack.io/com/github/Puharesource/TitleManager/2.0.6/javadoc/)
+* [JavaDoc](https://tarkan.dev/javadoc/titlemanager/)
 * [[Title messages|Developers-Title-Messages]]
 * [[Actionbar messages|Developers-Actionbar-Messages]]
 * [[Player list header and footer|Developers-Player-List-Header-And-Footer]]
