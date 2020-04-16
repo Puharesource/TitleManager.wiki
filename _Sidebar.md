@@ -1,6 +1,7 @@
 ### Users
 * [Download / Forums](http://www.spigotmc.org/resources/titlemanager.1049/)
 * [[Configuration Examples|config]]
+* [Animation Generator](https://tarkan.dev/tmgenerator)
 * [[Animation Examples|animation-config]]
 * [[Script Examples|scripts]]
 * [[Commands|commands]]
