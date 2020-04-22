@@ -23,6 +23,7 @@ For more placeholders download the plugin [Clips PlaceholderAPI](https://www.spi
 | %{group}              | The primary group name of the player. *(requires vault)* |
 | %{balance}            | The player's balance. |
 | %{safe-online}        | The amount of online player's without vanished players. (Requires Essentials, VanishNoPacket and / or SuperVanish) |
+| %{tps} | Shows the TPS of the server |
 
 #### BungeeCord Placeholders
 
