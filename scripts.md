@@ -67,3 +67,21 @@ Usage: `${count_down:[fade-in,stay,fade-out]10}` (10 is he amount that will be c
 </h3>
 
 Usage: `${count_up:[fade-in,stay,fade-out]10}` (10 is he amount that will be counted)
+
+<h3>Example:</h3>
+<h3 align="center">
+    No Example available (color gradient)
+    <br>
+    Creates a gradient with the given text and HEX colors that cycles through each color.
+</h3>
+
+Usage: `${gradient:[#ff0000,#00ff00,#0000ff,#ff0000]My HEX gradient text}`
+
+<h3>Example:</h3>
+<h3 align="center">
+    No Example available (color cycle)
+    <br>
+    Creates a single color that fades into all of the given colors.
+</h3>
+
+Usage: `${gradient_color:[#ff0000,#00ff00,#0000ff]}My HEX colored text`
