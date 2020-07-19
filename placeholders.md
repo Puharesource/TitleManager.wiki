@@ -24,6 +24,8 @@ For more placeholders download the plugin [Clips PlaceholderAPI](https://www.spi
 | %{balance}            | The player's balance. |
 | %{safe-online}        | The amount of online player's without vanished players. (Requires Essentials, VanishNoPacket and / or SuperVanish) |
 | %{tps} | Shows the TPS of the server |
+| %{c:YourHexColorHere} | (Minecraft v1.16 and above only) Creates a HEX color code. Replace `YourHexColorHere` with a HEX color, example: `%{c:#ffff00}` |
+| %{gradient:[Your,Colors,Here]YourTextHere} | (Minecraft v1.16 and above only) Creates a HEX color gradient. Replace `Your,Colors,Here` with a comma-separated list of HEX colors & YourTextHere with the text you want to have a gradient, example: `%{gradient:[#ff0000,#00ff00,#0000ff]My HEX gradient text}` |
 
 #### BungeeCord Placeholders
 
