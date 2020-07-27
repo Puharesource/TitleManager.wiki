@@ -72,10 +72,12 @@ Usage: `${count_up:[fade-in,stay,fade-out]10}` (10 is he amount that will be cou
 <h3 align="center">
     No Example available (color gradient)
     <br>
-    Creates a gradient with the given text and HEX colors that cycles through each color.
+    Creates a gradient with the given text and HEX colors that cycles through each color and has bold text.
+    <br>
+    You can use `bold`, `strikethrough`, `underline` & `magic` to change the style of the text.
 </h3>
 
-Usage: `${gradient:[#ff0000,#00ff00,#0000ff,#ff0000]My HEX gradient text}`
+Usage: `${gradient:[#ff0000,#00ff00,#0000ff,#ff0000,bold]My HEX gradient text}`
 
 <h3>Example:</h3>
 <h3 align="center">
