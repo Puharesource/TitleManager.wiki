@@ -1,6 +1,7 @@
 # TitleManager Wiki!
 
 ![Header](https://i.imgur.com/dSmNihT.gif)
+![Header_Sidebar](https://i.imgur.com/DjAXN6W.gif)
 
 Welcome to the wiki page! Look in the sidebar to the right, for more information.
 ***
