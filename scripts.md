@@ -70,8 +70,7 @@ Usage: `${count_up:[fade-in,stay,fade-out]10}` (10 is he amount that will be cou
 
 <h3>Example:</h3>
 <h3 align="center">
-    No Example available (color gradient)
-    <br>
+    <img src="https://i.imgur.com/DjAXN6W.gif" alt="Gradient script">
     Creates a gradient with the given text and HEX colors that cycles through each color and has bold text.
     <br>
     You can use `bold`, `strikethrough`, `underline` & `magic` to change the style of the text.
